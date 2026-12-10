@@ -1,0 +1,10 @@
+export * from './error.interface'
+export * from './response.interface'
+export * from './user.interface'
+export * from './follow.interface'
+export * from './paginate.interface'
+
+export * from "./soft-delete.interface";
+export * from "./post.interface";
+export * from "./comment.interface";
+export * from './notification.interface'
